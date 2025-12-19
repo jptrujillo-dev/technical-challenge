@@ -46,7 +46,8 @@ function tlc_projects_list_shortcode( $atts ) {
 
     if ( $projects_query->have_posts() ) {
         // Tailwind Grid Container for the projects list
-        echo '<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 my-10">';
+        echo '<div class="max-w-7xl mx-auto px-4 py-12">';
+        echo '<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">';
         
         while ( $projects_query->have_posts() ) {
             $projects_query->the_post();
@@ -76,10 +77,13 @@ function tlc_projects_list_shortcode( $atts ) {
             <?php
         }
         
-        echo '</div>';
+        echo '</div>'; // End of the grid   
+        echo '</div>'; // End of the container
         wp_reset_postdata();
     } else {
+        echo '<div class="max-w-7xl mx-auto px-4 py-12">';
         echo '<div class="p-6 border-l-4 border-yellow-400 bg-yellow-50 text-yellow-700">No projects found for this technology.</div>';
+        echo '</div>';
     }
 
     $output = ob_get_clean();
