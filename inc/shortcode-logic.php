@@ -7,9 +7,9 @@ if ( ! defined( 'ABSPATH' ) ) exit;
 
 function tlc_projects_list_shortcode( $atts ) {
 
-    // Change this value (e.g., to 'v2') to instantly invalidate cache for ALL projects
+    // Change this value (e.g., to 'v3') to instantly invalidate cache for ALL projects
     // useful when deploying design changes to thousands of posts.
-    $ui_version = 'v1';
+    $ui_version = 'v2';
 
     // Sanitize input attributes
     $args = shortcode_atts( array(
@@ -19,7 +19,7 @@ function tlc_projects_list_shortcode( $atts ) {
     $tech_slug = sanitize_title( $args['tech'] );
 
     if ( empty( $tech_slug ) ) {
-        return '<p>Error: Please specify a technology (e.g. [latest_projects tech="php"]).</p>';
+        return '<p>Error: Please specify a technology example: [latest_projects tech="php"].</p>';
     }
 
     // Check for cache (Transient)
