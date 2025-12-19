@@ -56,3 +56,10 @@ function tlc_register_custom_content() {
 }
 
 add_action( 'init', 'tlc_register_custom_content' );
+
+// Clear cache when a project is saved/updated
+function tlc_clear_project_transients() {
+    global $wpdb;
+    $wpdb->query("DELETE FROM $wpdb->options WHERE option_name LIKE '_transient_tlc_projects_%'");
+}
+add_action( 'save_post_projects', 'tlc_clear_project_transients' );
