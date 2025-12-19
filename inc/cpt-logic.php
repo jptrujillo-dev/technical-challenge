@@ -57,6 +57,35 @@ function tlc_register_custom_content() {
 
 add_action( 'init', 'tlc_register_custom_content' );
 
+/**
+ * Seed data from JSON file if no projects exist
+ */
+function tlc_seed_data_from_json() {
+    // Only run if we don't have projects to avoid duplicates
+    $existing = get_posts(array('post_type' => 'projects', 'posts_per_page' => 1));
+    if ( ! empty($existing) ) return;
+
+    $json_file = TLC_PATH . 'data/projects.json';
+    if ( ! file_exists($json_file) ) return;
+
+    $data = json_decode(file_get_contents($json_file), true);
+
+    foreach ( $data as $item ) {
+        $post_id = wp_insert_post(array(
+            'post_title'   => $item['title'],
+            'post_content' => $item['excerpt'],
+            'post_excerpt' => $item['excerpt'],
+            'post_status'  => 'publish',
+            'post_type'    => 'projects',
+        ));
+
+        if ( $post_id ) {
+            wp_set_object_terms($post_id, $item['tech'], 'technology');
+        }
+    }
+}
+add_action('admin_init', 'tlc_seed_data_from_json');
+
 // Clear cache when a project is saved/updated
 function tlc_clear_project_transients() {
     global $wpdb;

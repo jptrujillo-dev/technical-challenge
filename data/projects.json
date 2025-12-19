@@ -1,0 +1,22 @@
+[
+    {
+        "title": "E-commerce Platform",
+        "tech": "WordPress",
+        "excerpt": "A full-scale online store built with WooCommerce and custom blocks."
+    },
+    {
+        "title": "React Dashboard",
+        "tech": "React",
+        "excerpt": "Internal analytics tool with real-time data visualization."
+    },
+    {
+        "title": "Mobile Banking App",
+        "tech": "PHP",
+        "excerpt": "Secure backend API for a fintech mobile application."
+    },
+    {
+        "title": "Corporate Website",
+        "tech": "WordPress",
+        "excerpt": "Multilingual site for a global consulting firm."
+    }
+]
