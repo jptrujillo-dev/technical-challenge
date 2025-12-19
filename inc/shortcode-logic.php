@@ -6,6 +6,11 @@
 if ( ! defined( 'ABSPATH' ) ) exit;
 
 function tlc_projects_list_shortcode( $atts ) {
+
+    // Change this value (e.g., to 'v2') to instantly invalidate cache for ALL projects
+    // useful when deploying design changes to thousands of posts.
+    $ui_version = 'v1';
+
     // Sanitize input attributes
     $args = shortcode_atts( array(
         'tech' => '',
@@ -18,7 +23,7 @@ function tlc_projects_list_shortcode( $atts ) {
     }
 
     // Check for cache (Transient)
-    $transient_key = 'tlc_projects_' . $tech_slug;
+    $transient_key = 'tlc_projects_' . $ui_version . '_' . $tech_slug;
     $output = get_transient( $transient_key );
 
     if ( false !== $output ) {
