@@ -1,22 +1,67 @@
 [
     {
-        "title": "E-commerce Platform",
-        "tech": "WordPress",
-        "excerpt": "A full-scale online store built with WooCommerce and custom blocks."
-    },
-    {
-        "title": "React Dashboard",
+        "title": "Fintech Banking App",
         "tech": "React",
-        "excerpt": "Internal analytics tool with real-time data visualization."
+        "excerpt": "A secure mobile banking application with real-time transaction monitoring and biometric authentication."
     },
     {
-        "title": "Mobile Banking App",
-        "tech": "PHP",
-        "excerpt": "Secure backend API for a fintech mobile application."
-    },
-    {
-        "title": "Corporate Website",
+        "title": "Corporate News Portal",
         "tech": "WordPress",
-        "excerpt": "Multilingual site for a global consulting firm."
+        "excerpt": "High-traffic news platform for a global media company, optimized for Core Web Vitals."
+    },
+    {
+        "title": "Inventory Management API",
+        "tech": "PHP",
+        "excerpt": "RESTful API built to handle warehouse logistics and sync with third-party ERP systems."
+    },
+    {
+        "title": "E-Learning Platform",
+        "tech": "WordPress",
+        "excerpt": "LMS solution with gamification features, custom certificates, and student progress tracking."
+    },
+    {
+        "title": "Crypto Trading Dashboard",
+        "tech": "React",
+        "excerpt": "Real-time cryptocurrency exchange interface using WebSockets for live price updates."
+    },
+    {
+        "title": "Legacy System Migration",
+        "tech": "PHP",
+        "excerpt": "Refactoring of a monolith legacy codebase into microservices using modern PHP standards."
+    },
+    {
+        "title": "Healthcare Patient Portal",
+        "tech": "React",
+        "excerpt": "HIPAA-compliant portal for patients to schedule appointments and view medical records."
+    },
+    {
+        "title": "WooCommerce Custom Checkout",
+        "tech": "WordPress",
+        "excerpt": "Bespoke checkout flow integration with multiple payment gateways and dynamic shipping calculation."
+    },
+    {
+        "title": "Real Estate Listing Engine",
+        "tech": "PHP",
+        "excerpt": "Backend search engine for property listings with complex filtering and geolocation features."
+    },
+    {
+        "title": "Social Media Analytics Tool",
+        "tech": "React",
+        "excerpt": "Data visualization dashboard for tracking engagement metrics across multiple social platforms."
+    },
+    {
+        "title": "Server Management CLI",
+        "tech": "PHP",
+        "excerpt": "Command-line interface tool built with PHP for automating server deployment tasks."
+    },
+    {
+        "title": "Non-Profit Charity Site",
+        "tech": "WordPress",
+        "excerpt": "Donation-focused website with recurring payment systems and event management capabilities."
+    },
+    {
+        "title": "Payment Gateway Integration",
+        "tech": "PHP",
+        "excerpt": "Custom library for processing secure payments with Stripe and PayPal APIs."
     }
 ]
